@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Notion 实时字数",
+  "version": "1.1.0",
+  "description": "在 Notion 页面右下角显示正文的实时字数。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.notion.so/*",
+        "https://*.notion.com/*",
+        "https://*.notion.site/*"
+      ],
+      "js": ["counter.js"],
+      "css": ["counter.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
