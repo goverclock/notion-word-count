@@ -31,3 +31,9 @@
 :root:has(.notion-app .notion-light-theme) #notion-live-character-count {
   color-scheme: light;
 }
+
+/* Hide the AI launcher, including when Notion recreates it after navigation. */
+.notion-ai-button,
+.notion-assistant-corner-origin-container [role="button"][aria-label="ai" i][aria-haspopup="dialog"] {
+  display: none !important;
+}
