@@ -1,15 +1,20 @@
-# Notion 实时字数（notion-word-count）
+# Notion 增强（notion-enhancements）
 
-在 Notion 网页右下角显示 `字数 1,234`。打字、粘贴、删除或切换页面后会自动更新。扩展还会自动隐藏右下角的 Notion AI 悬浮按钮。
+适用于 Brave、Chrome 和 Edge 的 Notion 网页扩展，安装后自动启用两项功能。
+
+- **实时字数**　在页面右下角显示 `字数 1,234`，打字、粘贴、删除或切换页面后自动更新。
+- **隐藏 Notion AI 悬浮按钮**　页面加载时隐藏右下角的 AI 入口。工作区的 AI 设置不受影响。
 
 ## 安装
 
-1. 克隆本仓库，或下载源码 ZIP 后解压。把包含 `manifest.json` 的文件夹留在固定位置。
+1. 克隆本仓库，或[下载源码 ZIP](https://github.com/goverclock/notion-enhancements/archive/refs/heads/main.zip) 后解压。把包含 `manifest.json` 的文件夹留在固定位置。
 2. 在 Brave 地址栏输入 `brave://extensions`。Chrome 使用 `chrome://extensions`，Edge 使用 `edge://extensions`。
 3. 打开「开发者模式」，点击「加载已解压的扩展程序」，选择包含 `manifest.json` 的文件夹。
 4. 刷新已经打开的 Notion 页面。
 
-更新时，将新版文件覆盖到浏览器已加载的扩展文件夹（如果直接加载了 Git 仓库，拉取更新即可）。在扩展管理页重新加载「Notion 实时字数」，再刷新 Notion 页面。
+## 从旧版更新
+
+已安装「Notion 实时字数」的用户可以保留原文件夹和路径。将新版文件覆盖到浏览器已加载的扩展文件夹，或在已加载的 Git 仓库中运行 `git pull`。在扩展管理页点击原扩展的「重新加载」，确认名称变为「Notion 增强」，再刷新 Notion 页面。
 
 ## 统计口径
 
